@@ -1,20 +1,20 @@
 {
-  "name": "stftpitchshift",
-  "package": "stftpitchshift",
-  "version": "1.0.0",
-  "title": "مكتبة stftpitchshift — مكتبة stftpitchshift للغة APL للغة APL",
-  "description": "مكتبة stftpitchshift للغة APL. كلمات عربية للغة APL تلف حزمة stftpitchshift.",
-  "entry": "stftpitchshift_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stftpitchshift"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stftpitchshift"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stftpitchshift"
+ "name": "stftpitchshift",
+ "package": "stftpitchshift",
+ "version": "1.0.0",
+ "title": "مكتبة stftpitchshift للغة APL",
+ "description": "مكتبة stftpitchshift للغة APL. كلمات عربية للغة APL تلف حزمة stftpitchshift.",
+ "entry": "stftpitchshift_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stftpitchshift"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stftpitchshift"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stftpitchshift"
 }
