@@ -3,7 +3,7 @@
  "package": "stftpitchshift",
  "version": "1.0.0",
  "title": "مكتبة stftpitchshift للغة APL",
- "description": "مكتبة stftpitchshift للغة APL. كلمات عربية للغة APL تلف حزمة stftpitchshift.",
+ "description": "تغيير حدّة الصوت وجرسه بأسماء عربية: التحويل الطيفي والإطارات.",
  "entry": "stftpitchshift_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
